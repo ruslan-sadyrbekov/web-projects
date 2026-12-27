@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript form</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="form.js" defer></script>
+</head>
+<body>
+  <main>
+    <nav><a href="clock.html">Clock</a><a aria-current="page" href="form.html">Form</a></nav>
+    <h1>JavaScript form</h1>
+    <form name="myForm" id="myForm">
+      <label for="fname">Name:</label>
+      <input id="fname" type="text" name="fname" aria-required="true" autocomplete="given-name">
+      <button type="submit">Submit</button>
+    </form>
+    <p id="result" role="status"></p>
+  </main>
+</body>
+</html>

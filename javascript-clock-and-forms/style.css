@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  background: #f5f7fa;
+  color: #202b3c;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  width: min(100% - 2rem, 38rem);
+  margin: 3rem auto;
+  padding: 1.5rem;
+  background: white;
+  border: 1px solid #dce1e8;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+a {
+  color: #245c91;
+}
+
+a[aria-current="page"] {
+  font-weight: bold;
+}
+
+select, input, button {
+  font: inherit;
+  padding: 0.4rem;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+form {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+#clock, #result {
+  font-size: 1.2rem;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Movie Picker</title>
+<style>body{font:18px/1.6 system-ui;background:#f4f1e9;color:#152f2a;max-width:800px;margin:50px auto;padding:24px}button{font:inherit;padding:12px 24px;background:#176c58;color:white;border:0;border-radius:6px;cursor:pointer}li{margin:8px 0}.film{padding:28px 0;border-block:1px solid #ccc}</style>
+<h1>Something good to watch.</h1><p>A small watchlist with four fictional films and sample ratings.</p>
+{% if movie %}<section class="film"><h2>{{movie[1]}}</h2><p>{{movie[2]}} · Rating {{movie[3]}}</p>
+<form action="/watched" method="post"><input type="hidden" name="csrf" value="{{session.csrf}}"><button>Mark as watched</button></form></section>{% endif %}
+<form action="/next" method="post"><input type="hidden" name="csrf" value="{{session.csrf}}"><p><button>Choose an unwatched film</button></p></form>
+<h2>Watch history</h2><ul>{% for row in history %}<li>{{row[1]}} ({{row[2]}})</li>{% else %}<li>No watched films yet.</li>{% endfor %}</ul>
+<p>Local single-user demo. History is shared by browsers using this local database.</p></html>

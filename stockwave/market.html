@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Market – StockWave</title>
+  <link rel="stylesheet" href="assets/css/market.css" />
+  <link rel="stylesheet" href="assets/css/demo.css" />
+</head>
+<body class="market-page">
+  <header class="header">
+    <a class="logo-container" href="index.html">
+      <h1>StockWave</h1>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-controls="mainMenu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="mainMenu" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="market.html" class="active" aria-current="page">Market</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="upgrade.html">Pro Version</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+  </header>
+  <main class="main">
+    <div class="section">
+      <section class="card news-list">
+        <h2>Market brief</h2>
+        <p class="demo-label">Fictional practice notes</p>
+        <article class="news-card">
+          <h3 class="news-title">Technology sector sample</h3>
+          <p class="news-snippet">The demo feed includes a rising, falling and unchanged quote to demonstrate price movements.</p>
+        </article>
+        <article class="news-card">
+          <h3 class="news-title">Reading the chart</h3>
+          <p class="news-snippet">Choose a stock to view its six sample closing prices and company card.</p>
+        </article>
+      </section>
+      <section class="card stocks">
+        <h2>Stocks</h2>
+        <div class="section-status">
+          <p id="marketStatus" role="status">Loading demo prices...</p>
+          <button type="button" id="retryMarket" class="text-button">Refresh</button>
+        </div>
+        <div id="stockList"></div>
+      </section>
+    </div>
+  </main>
+  <dialog id="stockModal" class="stock-dialog" aria-labelledby="modalTitle">
+    <div class="modal-heading">
+      <h2 id="modalTitle">Stock Chart</h2>
+      <button id="closeModal" class="close-button" aria-label="Close chart" type="button">×</button>
+    </div>
+    <p class="demo-label">Synthetic closing prices</p>
+    <canvas id="chartContainer" class="chart-wrapper" width="640" height="220" role="img" aria-label="Sample stock closing price chart"></canvas>
+    <div id="modalCompanyInfo" class="company-info"></div>
+  </dialog>
+  <footer class="footer">
+    <strong>StockWave</strong> · Local learning demo
+    <div class="footer-links">
+      <a href="market.html">Market</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="upgrade.html">Plan preview</a>
+    </div>
+    <p>Illustrative data and balances.</p>
+  </footer>
+  <script src="assets/js/navigation.js" defer></script>
+  <script src="assets/js/demo.js" defer></script>
+  <script src="assets/js/market.js" defer></script>
+</body>
+</html>

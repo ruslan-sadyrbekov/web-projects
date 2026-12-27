@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pro Version – StockWave</title>
+  <link rel="stylesheet" href="assets/css/upgrade.css" />
+  <link rel="stylesheet" href="assets/css/demo.css" />
+</head>
+<body class="upgrade-page">
+  <header class="header">
+    <a class="logo-container" href="index.html">
+      <h1>StockWave</h1>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-controls="mainMenu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="mainMenu" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="market.html">Market</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="upgrade.html" class="active" aria-current="page">Pro Version</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+  </header>
+  <main>
+    <h2 class="upgrade-title">StockWave plan preview</h2>
+    <p class="upgrade-subtitle">Illustrative subscription cards from the original prototype.</p>
+    <div class="plans-container">
+      <section class="plan-card">
+        <h3>Basic</h3>
+        <div class="price">€0<span>/mo</span></div>
+        <ul>
+          <li>1 chart per tab</li>
+          <li>3 indicators per chart</li>
+          <li>10 price alerts</li>
+          <li>Standard support</li>
+        </ul>
+        <button type="button" class="btn-disabled" disabled>Demo plan</button>
+      </section>
+      <section class="plan-card highlight">
+        <h3>Pro</h3>
+        <div class="price">€29.95<span>/mo</span></div>
+        <ul>
+          <li>5 charts per tab</li>
+          <li>15 indicators per chart</li>
+          <li>100 price alerts</li>
+          <li>Priority support</li>
+        </ul>
+        <button type="button" class="btn-primary" id="previewPro">Preview Pro</button>
+      </section>
+    </div>
+    <p id="planStatus" role="status">Sample feature and price display. No payment is requested.</p>
+  </main>
+  <footer class="footer">
+    <strong>StockWave</strong> · Local learning demo
+    <div class="footer-links">
+      <a href="market.html">Market</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="upgrade.html">Plan preview</a>
+    </div>
+    <p>Illustrative data and balances.</p>
+  </footer>
+  <script src="assets/js/navigation.js" defer></script>
+  <script src="assets/js/upgrade.js" defer></script>
+</body>
+</html>

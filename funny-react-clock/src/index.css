@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  background: #f5f7fa;
+  color: #202b3c;
+  font-family: system-ui, sans-serif;
+}
+
+.clock {
+  width: min(100% - 2rem, 38rem);
+  margin: 3rem auto;
+  padding: 1.5rem;
+  background: white;
+  border: 1px solid #dce1e8;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+select {
+  padding: 0.4rem;
+  font: inherit;
+}
+
+time {
+  display: block;
+  margin-top: 1.5rem;
+  font-size: 1.3rem;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home – StockWave</title>
+  <link rel="stylesheet" href="assets/css/index.css" />
+  <link rel="stylesheet" href="assets/css/demo.css" />
+</head>
+<body class="home-page">
+  <header class="header">
+    <a class="logo-container" href="index.html">
+      <h1>StockWave</h1>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-controls="mainMenu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="mainMenu" aria-label="Main navigation">
+      <a href="index.html" class="active" aria-current="page">Home</a>
+      <a href="market.html">Market</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="upgrade.html">Pro Version</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+  </header>
+  <main class="hero">
+    <section class="hero-preview" aria-label="Sample market preview">
+      <h2>Market preview</h2>
+      <p class="demo-label">Synthetic sample data</p>
+      <canvas id="previewChart" width="440" height="180" aria-label="Sample Apple price history" role="img"></canvas>
+      <ul id="homeQuotes" class="preview-quotes"><li>Loading sample prices...</li></ul>
+    </section>
+    <div class="hero-text">
+      <p class="demo-label">StockWave Web · Learning demo</p>
+      <h2>Explore the market</h2>
+      <p>Browse sample stock prices, chart histories and a virtual portfolio from a simple web interface.</p>
+      <a href="market.html" class="btn-primary">Explore market</a>
+      <a href="portfolio.html" class="secondary-link">View demo portfolio</a>
+    </div>
+  </main>
+  <footer class="footer">
+    <strong>StockWave</strong> · Local learning demo
+    <div class="footer-links">
+      <a href="market.html">Market</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="upgrade.html">Plan preview</a>
+    </div>
+    <p>Illustrative data and balances.</p>
+  </footer>
+  <script src="assets/js/navigation.js" defer></script>
+  <script src="assets/js/demo.js" defer></script>
+  <script src="assets/js/home.js" defer></script>
+</body>
+</html>

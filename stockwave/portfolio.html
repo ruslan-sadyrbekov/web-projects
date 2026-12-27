@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio – StockWave</title>
+  <link rel="stylesheet" href="assets/css/portfolio.css" />
+  <link rel="stylesheet" href="assets/css/demo.css" />
+</head>
+<body class="portfolio-page">
+  <header class="header">
+    <a class="logo-container" href="index.html">
+      <h1>StockWave</h1>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-controls="mainMenu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="mainMenu" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="market.html">Market</a>
+      <a href="portfolio.html" class="active" aria-current="page">Portfolio</a>
+      <a href="upgrade.html">Pro Version</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+  </header>
+  <main class="portfolio-main">
+    <section class="card value-card">
+      <h2>Demo portfolio</h2>
+      <div class="section-status">
+        <p id="portfolioStatus" role="status">Loading demo holdings...</p>
+        <button type="button" id="retryPortfolio" class="text-button">Refresh</button>
+      </div>
+      <p class="demo-label">Total virtual value</p>
+      <div class="balance" id="totalValue">—</div>
+      <div class="growth">
+        <span class="profit" id="profitValue">—</span>
+        <span id="profitPercent">—</span>
+      </div>
+      <p class="demo-label">Holdings value change from sample cost</p>
+      <div class="graph-placeholder">
+        <canvas id="portfolioChart" width="400" height="180" role="img" aria-label="Synthetic holdings value chart"></canvas>
+      </div>
+      <p class="demo-label" id="chartCaption">Sample holdings history</p>
+      <div class="range-buttons">
+        <button type="button" data-points="3" aria-pressed="false">3 points</button>
+        <button type="button" data-points="6" aria-pressed="true">All 6 points</button>
+      </div>
+    </section>
+    <section class="card cash-card">
+      <h2>Cash <span id="cashTotal">—</span></h2>
+      <div class="cash-pots">
+        <div>Main pot<br><strong id="mainCash">—</strong></div>
+        <div>Spending pot<br><strong id="spendingCash">—</strong></div>
+      </div>
+      <div id="cashActions">
+        <label for="cashAmount">Demo amount (EUR)</label>
+        <input id="cashAmount" inputmode="decimal" type="text" placeholder="25.00" disabled />
+        <div class="actions">
+          <button type="button" data-action="deposit" disabled>Deposit</button>
+          <button type="button" data-action="move" disabled>Move cash</button>
+          <button type="button" data-action="withdraw" disabled>Withdraw</button>
+          <button type="button" id="resetCash" disabled>Reset demo</button>
+        </div>
+      </div>
+      <p class="demo-label">Move cash transfers from the main pot to the spending pot.</p>
+      <p id="cashStatus" role="status">Virtual balances are stored in this browser.</p>
+      <div class="investments-section">
+        <h3 class="section-title">Investments <span id="investmentTotal">—</span></h3>
+        <ul id="investmentList"></ul>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <strong>StockWave</strong> · Local learning demo
+    <div class="footer-links">
+      <a href="market.html">Market</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="upgrade.html">Plan preview</a>
+    </div>
+    <p>Illustrative data and balances.</p>
+  </footer>
+  <script src="assets/js/navigation.js" defer></script>
+  <script src="assets/js/demo.js" defer></script>
+  <script src="assets/js/portfolio-data.js" defer></script>
+  <script src="assets/js/portfolio.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "stockwave-web-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test test_stockwave.js"
+  }
+}
